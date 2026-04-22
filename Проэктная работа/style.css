@@ -1,0 +1,192 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  color: inherit;
+  list-style: none;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1270px;
+  margin: 0 auto;
+}
+
+header {
+  background-color: black;
+}
+
+nav {
+  padding-top: 39px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  h2 {
+    color: white;
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+}
+
+.bola-nav input {
+  padding: 14px 116px 14px 14px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #666666;
+}
+
+.bola-nav img {
+  position: relative;
+  right: 30px;
+}
+
+.bola-nav ol {
+  display: flex;
+  gap: 40px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: white;
+}
+
+.ota-header {
+  background-image: url(./slider2\ 2.png);
+  height: 300px;
+  width: 1280px;
+  display: flex;
+  flex-direction: column;
+  gap: 89px;
+  margin-top: 30px;
+  h1 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #ffffff;
+    width: 277px;
+    height: 96px;
+  }
+  button {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    background-color: #76b900;
+    width: 109px;
+    height: 55px;
+  }
+}
+
+.h1 {
+  margin-top: 12px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #000000;
+}
+
+main {
+  background-color: #f5f5f5;
+}
+
+.cards {
+  box-shadow: 0px 17px 27px -4px #00000040;
+  height: 302px;
+  width: 290px;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+.small-div p a {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #000000;
+  margin: 27px 71px 20px 96px;
+}
+
+.cards h3 {
+  margin: 20px 56px 37px 56px;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #000000;
+}
+
+.small-div img {
+  position: relative;
+  left: 170px;
+  bottom: 15px;
+}
+
+.sect {
+  background-color: #ffffff;
+  margin-top: 39px;
+  width: 1280px;
+  height: 351px;
+}
+
+.bola-sect h1 {
+  color: #67b900;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.bola-sect p {
+  margin-top: 28px;
+  margin-bottom: 58px;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #000000;
+}
+.bola-sect button {
+  background-color: #76b900;
+  padding: 20px 32px;
+  border: none;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #000000;
+}
+
+body {
+  background-color: #f5f5f5;
+}
+
+.ota-last {
+  background-color: #ffffff;
+  padding: 80px 25px 80px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 7px;
+}
+
+.bola-last h4 {
+  font-weight: 800;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #666666;
+}
